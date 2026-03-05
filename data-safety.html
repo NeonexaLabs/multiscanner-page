@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Data Safety — Multiscanner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Space Grotesk', Arial, sans-serif; margin: 24px; color:#222; background: #fffaf0; }
+        .wrap { max-width: 780px; margin: 0 auto; padding: 28px; background: #fff; border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,0.05); }
+        h1 { color: #ffb300; margin-top: 0; }
+        h2 { color: #ff8f00; }
+        p { line-height: 1.5; }
+        a { color: #ff8f00; }
+        .back { margin-top: 20px; display:inline-block; text-decoration:none; color:#555; }
+        ul { line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <h1>Data Safety</h1>
+        <p>Last updated: March 2026</p>
+
+        <h2>Overview</h2>
+        <p>Multiscanner (Neonxa Labs) uses your device's camera and may request permission to read images from your device's gallery when you choose to analyze existing photos. The app performs all scanning and analysis locally. No images, video frames, or decoded data are uploaded to our servers.</p>
+
+        <h2>What data the app accesses</h2>
+        <ul>
+            <li><strong>Camera:</strong> Required to scan QR codes and barcodes in real time. The camera stream is processed on-device and not recorded or transmitted.</li>
+            <li><strong>Gallery / Photos:</strong> When you explicitly choose to analyze an image from your gallery, the app reads that image locally. Processing happens on-device and the image is not uploaded anywhere.</li>
+            <li><strong>Local Storage:</strong> Scan results (history) may be stored locally using SQLite. You can delete history from within the app or by clearing app data.</li>
+        </ul>
+
+        <h2>Why these permissions are needed</h2>
+        <p>Camera access is necessary for real-time scanning. Gallery access is optional and only requested when you choose to analyze an existing photo. You can decline permissions — without camera permission the real-time scanner will not work; without gallery access you can still scan using the camera.</p>
+
+        <h2>Data handling & retention</h2>
+        <p>All processing is local. The app does not transmit images, video frames, or decoded content to any server. Scan history is stored locally until you delete it. Exporting or sharing scan results is an explicit user action and may send data outside your device (for example, when sharing via email or other apps).</p>
+
+        <h2>Ads and third parties</h2>
+        <p>We may use Google AdMob to serve ads. Ad networks may collect device identifiers to show relevant ads; review their privacy documentation for details: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+        <h2>User controls</h2>
+        <ul>
+            <li>Revoke camera or gallery permissions via your device settings.</li>
+            <li>Clear local scan history via the in-app 'Clear History' button or by clearing app data.</li>
+            <li>Don't export or share results if you want data to remain local.</li>
+        </ul>
+
+        <h2>Security</h2>
+        <p>We take reasonable measures to protect local data on the device. However, the security of data stored locally depends on the device's security settings and environment.</p>
+
+        <h2>Contact</h2>
+        <p>For questions about data safety, contact: <strong>archillesakino@gmail.com</strong></p>
+
+        <a class="back" href="index.html">← Back to Multiscanner</a>
+    </div>
+</body>
+</html>
